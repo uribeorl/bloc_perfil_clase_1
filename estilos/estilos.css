@@ -1,0 +1,107 @@
+/*Estos estilos son generales*/
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: #333333;
+  margin: 0;
+  padding: 20px;
+}
+/*estilos para el contenido principal
+ (para que no ocupe toda la pantalla)*/
+.contenidoEncabezado {
+  max-width: 600px; /*ancho maximo de la pagina*/
+  margin: 20px auto; /*centrar el contenido*/
+  background-color: #ffffff; /*color de fondo*/
+  padding: 20px; /*espaciado interno*/
+  border-radius: 8px; /*bordes redondeados*/
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); /*sombra*/
+}
+
+header {
+  text-align: center;
+}
+
+nav a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  text-decoration: underline; /*efecto al pasar el mouse por encima*/
+}
+
+section {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0; /*linea divisoria*/
+}
+
+section:last-of-type {
+  border-bottom: none; /*elimina la linea divisoria del ultimo section*/
+}
+
+/*estilo para la imagen*/
+img {
+  display: block; /*esto permite central la imagen*/
+  margin: 15px auto; /*esto permite central la imagen*/
+  border-radius: 50%; /*bordes redondeados*/
+  border: 3px solid #007bff; /*borde azul*/
+}
+
+/*estilos del formulario*/
+input,
+textarea,
+button {
+  width: 100%; /*ocupa todo el ancho del contenedor*/
+  padding: 10px; /*espaciado interno*/
+  margin-top: 5px;
+  border: 1px solid #cccccc; /*borde gris claro*/
+  border-radius: 4px; /*bordes redondeados*/
+  box-sizing: border-box; /*incluye el padding y borde en el ancho total*/
+}
+
+button {
+  background-color: #28a745; /*color de fondo verde*/
+  color: #ffff; /*color del texto blanco*/
+  font-weight: bold; /*texto en negrita*/
+  font-size: 16px; /*tamaño de la fuente*/
+  border: none; /*sin borde*/
+  cursor: pointer; /*cambia el cursor al pasar por encima*/
+  margin-top: 15px; /*espaciado superior*/
+}
+
+button:hover {
+  background-color: #218838; /*color de fondo verde oscuro al pasar el mouse*/
+}
+
+footer {
+  text-align: center;
+  color: #777; /*color del texto gris*/
+  background-color: none; /*sin color de fondo*/
+}
+
+/*.cajageneral {
+  color: red;
+  font-size: 40px;
+  background-color: bisque;
+  font-size: 40px;
+  padding-left: 100px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+#caja2 {
+  color: rgb(124, 43, 57);
+  font-size: 40px;
+}
+
+.box {
+  background-color: black;
+  width: 250px;
+  height: 60px;
+  margin-top: 20px;
+  box-shadow: 100px 10px 6px 0px blue;
+}
+*/
