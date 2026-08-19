@@ -4,6 +4,22 @@ const carrito = [
   { nombre: "teclado mecanico", precio: 80 },
 ];
 
+Aviso("Mi primera funcion llamado");
+
+let valor = 0;
+
+let suma = Sumar(6, 7);
+
+alert(suma);
+
+function Aviso(cadena) {
+  alert(cadena);
+}
+function Sumar(valor1, valor2) {
+  let sumar = valor1 + valor2;
+  return sumar;
+}
+
 let total = 0;
 
 const listaHTML = document.getElementById("list-productos");

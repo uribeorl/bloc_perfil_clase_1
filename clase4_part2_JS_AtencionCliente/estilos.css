@@ -1,0 +1,12 @@
+.pantalla {
+  background: #34495e;
+  padding: 25px;
+  border-left: 5px solid #f1c40e;
+  max-width: 500px;
+  border-radius: 5px;
+}
+
+h1 {
+  color: #f1c40f;
+  margin-top: 0;
+}
